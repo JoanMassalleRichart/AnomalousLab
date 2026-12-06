@@ -9,7 +9,7 @@ decorator==5.3.1
 dill==0.4.1
 executing==2.3.0
 fbm==0.3.0
-filelock==4.2.12
+filelock==4.3.0
 fonttools==4.68.0
 fsspec==2026.9.0
 ipykernel==6.31.0
